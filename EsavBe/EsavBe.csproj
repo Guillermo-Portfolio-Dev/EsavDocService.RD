@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BB660D08-7A3B-49BB-8F9D-FE2BF631F2FA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EsavBe</RootNamespace>
+    <AssemblyName>EsavBe</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Azure.KeyVault.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Azure.KeyVault.Core.1.0.0\lib\net40\Microsoft.Azure.KeyVault.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAzure.Storage, Version=9.3.2.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAzure.Storage.9.3.3\lib\net45\Microsoft.WindowsAzure.Storage.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.10.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="beActivos.cs" />
+    <Compile Include="beAjusteInventario.cs" />
+    <Compile Include="beAnulacion.cs" />
+    <Compile Include="beAprobacionComercial.cs" />
+    <Compile Include="beArchivoRequest.cs" />
+    <Compile Include="beBancoCaja.cs" />
+    <Compile Include="beCanalVenta.cs" />
+    <Compile Include="beCategoriaInventario.cs" />
+    <Compile Include="beCierreTurnoCaja.cs" />
+    <Compile Include="beComanda.cs" />
+    <Compile Include="beComandaDetalle.cs" />
+    <Compile Include="beCompras.cs" />
+    <Compile Include="beComprasDetalle.cs" />
+    <Compile Include="beComprobante.cs" />
+    <Compile Include="beConduce.cs" />
+    <Compile Include="beConduceDetalle.cs" />
+    <Compile Include="beConfiguracionEmisor.cs" />
+    <Compile Include="beCorreo.cs" />
+    <Compile Include="beCotizacion.cs" />
+    <Compile Include="beCotizacionDetalle.cs" />
+    <Compile Include="beCuentaxCobrar.cs" />
+    <Compile Include="beDocManual.cs" />
+    <Compile Include="beDocumentoCobranza.cs" />
+    <Compile Include="beDocumentoCobranzaDetalle.cs" />
+    <Compile Include="beEmisionMasiva.cs" />
+    <Compile Include="beEmisor.cs" />
+    <Compile Include="beEmisorCampoAdicionalRegistro.cs" />
+    <Compile Include="beEstadoCobranza.cs" />
+    <Compile Include="beEstadoCuentaObj.cs" />
+    <Compile Include="beExportacion.cs" />
+    <Compile Include="beExportacionDetalle.cs" />
+    <Compile Include="beFacturacion.cs" />
+    <Compile Include="beFacturaConsumo.cs" />
+    <Compile Include="beFacturaConsumoDetalle.cs" />
+    <Compile Include="beFacturaDetalle.cs" />
+    <Compile Include="beFactura.cs" />
+    <Compile Include="beFilterConditionTable.cs" />
+    <Compile Include="beFirma.cs" />
+    <Compile Include="beGastosMenores.cs" />
+    <Compile Include="beGastosMenoresDetalle.cs" />
+    <Compile Include="beGubernamental.cs" />
+    <Compile Include="beGubernamentalDetalle.cs" />
+    <Compile Include="beHistorialAjusteInventario.cs" />
+    <Compile Include="beHistorialCxC.cs" />
+    <Compile Include="beInventario.cs" />
+    <Compile Include="beMenu.cs" />
+    <Compile Include="beNotaCredito.cs" />
+    <Compile Include="beNotaCreditoDetalle.cs" />
+    <Compile Include="beNotaDebito.cs" />
+    <Compile Include="beNotaDebitoDetalle.cs" />
+    <Compile Include="bePadronRnc.cs" />
+    <Compile Include="bePagosExterior.cs" />
+    <Compile Include="bePagosExteriorDetalle.cs" />
+    <Compile Include="beProveedor.cs" />
+    <Compile Include="beRCompras.cs" />
+    <Compile Include="beRegimenesEspeciales.cs" />
+    <Compile Include="beRegimenesEspecialesDetalle.cs" />
+    <Compile Include="beRegistroPagoFacturas.cs" />
+    <Compile Include="beReporteCierreTurno.cs" />
+    <Compile Include="beRespuesta.cs" />
+    <Compile Include="beResumen.cs" />
+    <Compile Include="beRol.cs" />
+    <Compile Include="beSede.cs" />
+    <Compile Include="beSerie.cs" />
+    <Compile Include="beTransferencia.cs" />
+    <Compile Include="beUsuario.cs" />
+    <Compile Include="beUsuarioActividad.cs" />
+    <Compile Include="beUtil.cs" />
+    <Compile Include="beWhatsapp.cs" />
+    <Compile Include="MetodoPago.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="beRegistroQR.cs" />
+    <Compile Include="RespuestaServicio.cs" />
+    <Compile Include="ResultadoSubidaResponse.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

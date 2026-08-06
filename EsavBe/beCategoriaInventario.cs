@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EsavBe
+{
+    public class beCategoriaInventario
+    {
+        public string cod_Id { get; set; }
+        public string nombre { get; set; }
+        public string descripcion { get; set; }
+    }
+}

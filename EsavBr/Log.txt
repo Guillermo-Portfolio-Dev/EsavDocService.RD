@@ -1,0 +1,108 @@
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:02:55
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:03:46
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:04:59
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:05:49
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:07:26
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:10:56
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:12:35
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 268
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 31
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:17:58
+-ExecuteSync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 649
+   en EsavBr.brGenerico.DescargaBlob(Stream outPutStream, String carpeta, String archivo)
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario)
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:37:16
+-ParseValue
+Unexpected character encountered while parsing value: ï. Path '', line 0, position 0.
+   en Newtonsoft.Json.JsonTextReader.ParseValue()
+   en Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   en Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   en Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   en Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   en Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brJdm.cs:línea 37
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:40:33
+-ParseValue
+Unexpected character encountered while parsing value: ï. Path '', line 0, position 0.
+   en Newtonsoft.Json.JsonTextReader.ParseValue()
+   en Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   en Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   en Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   en Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   en Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario)
+---------------------------------------
+-------------GuardarEstadoCobranzas ---------------
+20/11/2025 16:41:40
+-ParseValue
+Unexpected character encountered while parsing value: ﻿. Path '', line 0, position 0.
+   en Newtonsoft.Json.JsonTextReader.ParseValue()
+   en Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   en Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   en Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   en Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   en Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   en EsavBr.brJdm.GuardarEstadoCobranzas(String RncCliente, String RazonSocial, Int16 Estado, String Observacion, String Usuario)
+---------------------------------------
+-------------GuardarBus ---------------
+25/11/2025 13:09:04
+EsavBr.brBus-Load
+Error reading JObject from JsonReader. Current JsonReader item is not an object: String. Path '', line 1, position 12.
+   en Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   en Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   en EsavBr.brBus.GuardarBus(String tipoDocumentoId, String objCola, String idemisor, Int32 numero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brBus.cs:línea 35
+---------------------------------------

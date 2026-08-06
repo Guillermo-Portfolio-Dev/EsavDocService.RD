@@ -1,0 +1,15 @@
+# Excluir TODOS los archivos de configuración con o sin credenciales
+appsettings.json
+appsettings.*.json
+web.config
+App.config
+*.config
+
+# Excluir archivos de usuario y carpetas de compilar
+bin/
+obj/
+packages/
+*.nupkg
+*.user
+.vs/
+appsettings.Development.json

@@ -1,0 +1,1196 @@
+-------------SerieGuardar ---------------
+3/05/2023 11:23:13
+EsavBr.brSerie-OnError
+The INSERT statement conflicted with the FOREIGN KEY constraint "fk_serie_catalogo_01". The conflict occurred in database "dbEsavDocConfigDom", table "dbo.Catalogo_01", column 'Id'.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.Guardar(SqlConnection cnn, beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 38
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 21
+---------------------------------------
+-------------SerieGuardar ---------------
+3/05/2023 11:33:11
+EsavBr.brSerie-OnError
+The INSERT statement conflicted with the FOREIGN KEY constraint "fk_serie_catalogo_01". The conflict occurred in database "dbEsavDocConfigDom", table "dbo.Catalogo_01", column 'Id'.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.Guardar(SqlConnection cnn, beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 38
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 21
+---------------------------------------
+-------------SerieGuardar ---------------
+3/05/2023 12:36:23
+EsavBr.brSerie-OnError
+The INSERT statement conflicted with the FOREIGN KEY constraint "fk_serie_catalogo_01". The conflict occurred in database "dbEsavDocConfigDom", table "dbo.Catalogo_01", column 'Id'.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.Guardar(SqlConnection cnn, beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 38
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 21
+---------------------------------------
+-------------SerieGuardar ---------------
+3/05/2023 12:51:09
+EsavBr.brSerie-OnError
+The INSERT statement conflicted with the FOREIGN KEY constraint "fk_serie_catalogo_01". The conflict occurred in database "dbEsavDocConfigDom", table "dbo.Catalogo_01", column 'Id'.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.Guardar(SqlConnection cnn, beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 38
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 21
+---------------------------------------
+-------------SerieGuardar ---------------
+3/05/2023 12:51:46
+EsavBr.brSerie-OnError
+The INSERT statement conflicted with the FOREIGN KEY constraint "fk_serie_catalogo_01". The conflict occurred in database "dbEsavDocConfigDom", table "dbo.Catalogo_01", column 'Id'.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.Guardar(SqlConnection cnn, beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 38
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 21
+---------------------------------------
+-------------SerieGuardar ---------------
+4/05/2023 15:06:45
+EsavBr.brSerie-OnError
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Serie_Catalogo_01A". The conflict occurred in database "dbEsavDocConfigDom", table "dbo.Catalogo_01A", column 'Id'.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.Guardar(SqlConnection cnn, beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 38
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 21
+---------------------------------------
+-------------EnviarCola ---------------
+4/05/2023 16:37:00
+EsavBr.brBus-MoveNext
+The requested URI does not represent any resource on the server.
+RequestId:b2515ad9-9003-007a-35d0-7e621f000000
+Time:2023-05-04T21:36:49.8277551Z
+Status: 400 (The requested URI does not represent any resource on the server.)
+ErrorCode: InvalidUri
+
+Additional Information:
+UriPath: /do/132035305/2023/5/4/132035305010000003003.json
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidUri</Code><Message>The requested URI does not represent any resource on the server.
+RequestId:b2515ad9-9003-007a-35d0-7e621f000000
+Time:2023-05-04T21:36:49.8277551Z</Message><UriPath>/do/132035305/2023/5/4/132035305010000003003.json</UriPath></Error>
+
+Headers:
+x-ms-request-id: b2515ad9-9003-007a-35d0-7e621f000000
+x-ms-error-code: InvalidUri
+Content-Length: 311
+Content-Type: application/xml
+Date: Thu, 04 May 2023 21:36:49 GMT
+Server: Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola>d__23.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 172
+---------------------------------------
+-------------EnviarCola ---------------
+4/05/2023 16:40:57
+EsavBr.brBus-MoveNext
+The requested URI does not represent any resource on the server.
+RequestId:b80f6bc4-7003-0062-3ed1-7ebd78000000
+Time:2023-05-04T21:40:57.3632699Z
+Status: 400 (The requested URI does not represent any resource on the server.)
+ErrorCode: InvalidUri
+
+Additional Information:
+UriPath: /web-do/132035305/2023/5/4/132035305010000003004.json
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidUri</Code><Message>The requested URI does not represent any resource on the server.
+RequestId:b80f6bc4-7003-0062-3ed1-7ebd78000000
+Time:2023-05-04T21:40:57.3632699Z</Message><UriPath>/web-do/132035305/2023/5/4/132035305010000003004.json</UriPath></Error>
+
+Headers:
+x-ms-request-id: b80f6bc4-7003-0062-3ed1-7ebd78000000
+x-ms-error-code: InvalidUri
+Content-Length: 315
+Content-Type: application/xml
+Date: Thu, 04 May 2023 21:40:56 GMT
+Server: Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola>d__23.MoveNext()
+---------------------------------------
+-------------EnviarCola ---------------
+4/05/2023 16:45:30
+EsavBr.brBus-MoveNext
+The requested URI does not represent any resource on the server.
+RequestId:cb85837f-2003-008b-21d1-7e7b32000000
+Time:2023-05-04T21:45:30.2057379Z
+Status: 400 (The requested URI does not represent any resource on the server.)
+ErrorCode: InvalidUri
+
+Additional Information:
+UriPath: /web-bus-DO/132035305/2023/5/4/132035305010000003005.json
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidUri</Code><Message>The requested URI does not represent any resource on the server.
+RequestId:cb85837f-2003-008b-21d1-7e7b32000000
+Time:2023-05-04T21:45:30.2057379Z</Message><UriPath>/web-bus-DO/132035305/2023/5/4/132035305010000003005.json</UriPath></Error>
+
+Headers:
+x-ms-request-id: cb85837f-2003-008b-21d1-7e7b32000000
+x-ms-error-code: InvalidUri
+Content-Length: 319
+Content-Type: application/xml
+Date: Thu, 04 May 2023 21:45:29 GMT
+Server: Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola>d__23.MoveNext()
+---------------------------------------
+-------------EnviarCola ---------------
+4/05/2023 16:51:57
+EsavBr.brBus-MoveNext
+The requested URI does not represent any resource on the server.
+RequestId:20293a47-2003-006f-48d2-7e75ac000000
+Time:2023-05-04T21:51:13.3130836Z
+Status: 400 (The requested URI does not represent any resource on the server.)
+ErrorCode: InvalidUri
+
+Additional Information:
+UriPath: /web-bus-132035305/2023/5/4/132035305010000003006.json
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidUri</Code><Message>The requested URI does not represent any resource on the server.
+RequestId:20293a47-2003-006f-48d2-7e75ac000000
+Time:2023-05-04T21:51:13.3130836Z</Message><UriPath>/web-bus-132035305/2023/5/4/132035305010000003006.json</UriPath></Error>
+
+Headers:
+x-ms-request-id: 20293a47-2003-006f-48d2-7e75ac000000
+x-ms-error-code: InvalidUri
+Content-Length: 316
+Content-Type: application/xml
+Date: Thu, 04 May 2023 21:51:12 GMT
+Server: Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola>d__23.MoveNext()
+---------------------------------------
+-------------EnviarBusReporte ---------------
+16/05/2023 08:35:19
+EsavBr.brBus-End
+40400: Endpoint not found., Resource:sb://jdm-demo.servicebus.windows.net/rcrd-web-01. TrackingId:692fdc10-f653-41ab-85f2-11cec6125716_G13, SystemTracker:jdm-demo.servicebus.windows.net:rcrd-web-01, Timestamp:2023-05-16T13:29:35
+   en Microsoft.ServiceBus.Common.AsyncResult.End[TAsyncResult](IAsyncResult result)
+   en Microsoft.ServiceBus.Messaging.IteratorAsyncResult`1.RunSynchronously()
+   en Microsoft.ServiceBus.Messaging.MessageSender.OnSend(TrackingContext trackingContext, IEnumerable`1 messages, TimeSpan timeout)
+   en Microsoft.ServiceBus.Messaging.MessageSender.Send(TrackingContext trackingContext, IEnumerable`1 messages, TimeSpan timeout)
+   en Microsoft.ServiceBus.Messaging.MessageSender.Send(BrokeredMessage message)
+   en Microsoft.ServiceBus.Messaging.QueueClient.Send(BrokeredMessage message)
+   en EsavBr.brGenerico.<EnviarBusReporte>d__26.MoveNext()
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 08:57:17
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:05b5abac-a003-0085-37c7-885282000000
+Time:2023-05-17T13:57:14.3913891Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:05b5abac-a003-0085-37c7-885282000000
+Time:2023-05-17T13:57:14.3913891Z</Message></Error>
+
+Headers:
+x-ms-request-id: 05b5abac-a003-0085-37c7-885282000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 13:57:14 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarColaCM>d__24.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 201
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 09:01:08
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:509557b6-a003-0013-33c8-885b53000000
+Time:2023-05-17T14:01:05.9966650Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:509557b6-a003-0013-33c8-885b53000000
+Time:2023-05-17T14:01:05.9966650Z</Message></Error>
+
+Headers:
+x-ms-request-id: 509557b6-a003-0013-33c8-885b53000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 14:01:05 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarColaCM>d__24.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 201
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 09:01:46
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:50957e34-a003-0013-5fc8-885b53000000
+Time:2023-05-17T14:01:41.4403641Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:50957e34-a003-0013-5fc8-885b53000000
+Time:2023-05-17T14:01:41.4403641Z</Message></Error>
+
+Headers:
+x-ms-request-id: 50957e34-a003-0013-5fc8-885b53000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 14:01:41 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarColaCM>d__24.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 201
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 09:12:42
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:f7c21e8f-5003-0091-2ac9-881aed000000
+Time:2023-05-17T14:12:40.1368883Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:f7c21e8f-5003-0091-2ac9-881aed000000
+Time:2023-05-17T14:12:40.1368883Z</Message></Error>
+
+Headers:
+x-ms-request-id: f7c21e8f-5003-0091-2ac9-881aed000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 14:12:39 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarColaCM>d__24.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 201
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 09:20:19
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:e1ee345a-b003-0089-25ca-88c58a000000
+Time:2023-05-17T14:20:16.5898749Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:e1ee345a-b003-0089-25ca-88c58a000000
+Time:2023-05-17T14:20:16.5898749Z</Message></Error>
+
+Headers:
+x-ms-request-id: e1ee345a-b003-0089-25ca-88c58a000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 14:20:16 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarColaCM>d__24.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 201
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 09:27:26
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:509cd6b6-a003-0013-1ecb-885b53000000
+Time:2023-05-17T14:27:23.3910060Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:509cd6b6-a003-0013-1ecb-885b53000000
+Time:2023-05-17T14:27:23.3910060Z</Message></Error>
+
+Headers:
+x-ms-request-id: 509cd6b6-a003-0013-1ecb-885b53000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 14:27:23 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarColaCM>d__24.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 201
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 09:56:09
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:07463b58-6003-008a-51cf-8824ee000000
+Time:2023-05-17T14:53:55.7845853Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:07463b58-6003-008a-51cf-8824ee000000
+Time:2023-05-17T14:53:55.7845853Z</Message></Error>
+
+Headers:
+x-ms-request-id: 07463b58-6003-008a-51cf-8824ee000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 14:53:55 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola_>d__26.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 229
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 10:06:31
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:3392075b-f003-00a7-7bd0-88979d000000
+Time:2023-05-17T15:03:47.7766327Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:3392075b-f003-00a7-7bd0-88979d000000
+Time:2023-05-17T15:03:47.7766327Z</Message></Error>
+
+Headers:
+x-ms-request-id: 3392075b-f003-00a7-7bd0-88979d000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 15:03:46 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola_>d__26.MoveNext()
+---------------------------------------
+-------------EnviarCola ---------------
+17/05/2023 10:07:35
+EsavBr.brBus-MoveNext
+The specifed resource name contains invalid characters.
+RequestId:b98904b4-9003-006a-13d1-88a777000000
+Time:2023-05-17T15:07:32.2188198Z
+Status: 400 (The specifed resource name contains invalid characters.)
+ErrorCode: InvalidResourceName
+
+Content:
+<?xml version="1.0" encoding="utf-8"?><Error><Code>InvalidResourceName</Code><Message>The specifed resource name contains invalid characters.
+RequestId:b98904b4-9003-006a-13d1-88a777000000
+Time:2023-05-17T15:07:32.2188198Z</Message></Error>
+
+Headers:
+x-ms-request-id: b98904b4-9003-006a-13d1-88a777000000
+x-ms-version: 2018-11-09
+x-ms-error-code: InvalidResourceName
+Content-Length: 243
+Content-Type: application/xml
+Date: Wed, 17 May 2023 15:07:31 GMT
+Server: Windows-Azure-Queue/1.0 Microsoft-HTTPAPI/2.0
+
+   en Azure.Storage.Queues.QueueRestClient.<CreateAsync>d__6.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateInternal>d__46.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsInternal>d__49.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en Azure.Storage.Queues.QueueClient.<CreateIfNotExistsAsync>d__48.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brGenerico.<EnviarCola_>d__26.MoveNext()
+---------------------------------------
+-------------EnviarBusReporte ---------------
+17/07/2023 17:19:14
+EsavBr.brBus-End
+40400: Endpoint not found., Resource:sb://jdm-demo.servicebus.windows.net/rcrd-web-ct. TrackingId:8bf8de88-ce35-47e6-94af-d9389acf2f18_G84, SystemTracker:jdm-demo.servicebus.windows.net:rcrd-web-ct, Timestamp:2023-07-17T22:18:03
+   en Microsoft.ServiceBus.Common.AsyncResult.End[TAsyncResult](IAsyncResult result)
+   en Microsoft.ServiceBus.Messaging.IteratorAsyncResult`1.RunSynchronously()
+   en Microsoft.ServiceBus.Messaging.MessageSender.OnSend(TrackingContext trackingContext, IEnumerable`1 messages, TimeSpan timeout)
+   en Microsoft.ServiceBus.Messaging.MessageSender.Send(TrackingContext trackingContext, IEnumerable`1 messages, TimeSpan timeout)
+   en Microsoft.ServiceBus.Messaging.MessageSender.Send(BrokeredMessage message)
+   en Microsoft.ServiceBus.Messaging.QueueClient.Send(BrokeredMessage message)
+   en EsavBr.brGenerico.<EnviarBusReporte>d__25.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 216
+---------------------------------------
+-------------UsuarioValidar ---------------
+7/08/2023 08:52:09
+EsavBr.brUsuario-.ctor
+Login failed for user 'esavdoc21'.
+   en System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, DbConnectionPool pool, String accessToken, Boolean applyTransientFaultHandling, SqlAuthenticationProviderManager sqlAuthProviderManager)
+   en System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   en System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.Open()
+   en EsavBr.brUsuario.Validar(String idEmisor, String username, Byte[] password, beUsuario& outUsuario, List`1& outSede, List`1& outMenu) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brUsuario.cs:línea 26
+---------------------------------------
+-------------UsuarioValidar ---------------
+7/08/2023 08:52:41
+EsavBr.brUsuario-.ctor
+Login failed for user 'esavdoc21'.
+   en System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, DbConnectionPool pool, String accessToken, Boolean applyTransientFaultHandling, SqlAuthenticationProviderManager sqlAuthProviderManager)
+   en System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   en System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.Open()
+   en EsavBr.brUsuario.Validar(String idEmisor, String username, Byte[] password, beUsuario& outUsuario, List`1& outSede, List`1& outMenu) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brUsuario.cs:línea 26
+---------------------------------------
+-------------UsuarioValidar ---------------
+7/08/2023 08:54:36
+EsavBr.brUsuario-.ctor
+Login failed for user 'esavdoc21'.
+   en System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, DbConnectionPool pool, String accessToken, Boolean applyTransientFaultHandling, SqlAuthenticationProviderManager sqlAuthProviderManager)
+   en System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   en System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.Open()
+   en EsavBr.brUsuario.Validar(String idEmisor, String username, Byte[] password, beUsuario& outUsuario, List`1& outSede, List`1& outMenu) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brUsuario.cs:línea 26
+---------------------------------------
+-------------UsuarioValidar ---------------
+7/08/2023 08:58:13
+EsavBr.brUsuario-GetOrdinal
+Esavpay
+   en System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   en System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   en System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   en EsavDa.daUsuario.Validar(SqlConnection cnn, String idEmisor, String username, Byte[] password) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daUsuario.cs:línea 39
+   en EsavBr.brUsuario.Validar(String idEmisor, String username, Byte[] password, beUsuario& outUsuario, List`1& outSede, List`1& outMenu) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brUsuario.cs:línea 27
+---------------------------------------
+-------------EnviarBusReporte ---------------
+29/05/2024 16:22:13
+EsavBr.brBus-ThrowException
+40400: Endpoint not found., Resource:sb://jdm-demo.servicebus.windows.net/rcrd-web-ct. TrackingId:4f0145da-44e0-483e-84df-c82a06466221_G43, SystemTracker:jdm-demo.servicebus.windows.net:rcrd-web-ct, Timestamp:2024-05-29T21:22:12
+   en Microsoft.ServiceBus.Common.ExceptionExtensions.ThrowException(Exception exception)
+   en Microsoft.ServiceBus.Common.AsyncResult.End[TAsyncResult](IAsyncResult result)
+   en Microsoft.ServiceBus.Messaging.MessageSender.OnSend(TrackingContext trackingContext, IEnumerable`1 messages, TimeSpan timeout)
+   en Microsoft.ServiceBus.Messaging.MessageSender.Send(TrackingContext trackingContext, IEnumerable`1 messages, TimeSpan timeout)
+   en EsavBr.brGenerico.<EnviarBusReporte>d__25.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 216
+---------------------------------------
+-------------Save ---------------
+5/06/2024 15:50:26
+EsavBr.brFactura-ValidateCommand
+ExecuteNonQuery requiere una Connection abierta y disponible. El estado actual de la conexión es cerrada.
+   en System.Data.SqlClient.SqlCommand.ValidateCommand(String method, Boolean async)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daEmisorCampoAdicionalRegistro.Guardar(beEmisorCampoAdicionalRegistro oFactura) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daEmisorCampoAdicionalRegistro.cs:línea 30
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brFactura.cs:línea 178
+---------------------------------------
+-------------Save ---------------
+5/06/2024 15:51:35
+EsavBr.brFactura-ValidateCommand
+ExecuteNonQuery requiere una Connection abierta y disponible. El estado actual de la conexión es cerrada.
+   en System.Data.SqlClient.SqlCommand.ValidateCommand(String method, Boolean async)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daEmisorCampoAdicionalRegistro.Guardar(beEmisorCampoAdicionalRegistro oFactura) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daEmisorCampoAdicionalRegistro.cs:línea 30
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brFactura.cs:línea 178
+---------------------------------------
+-------------Save ---------------
+5/06/2024 15:52:30
+EsavBr.brFactura-ValidateCommand
+ExecuteNonQuery requiere una Connection abierta y disponible. El estado actual de la conexión es cerrada.
+   en System.Data.SqlClient.SqlCommand.ValidateCommand(String method, Boolean async)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daEmisorCampoAdicionalRegistro.Guardar(beEmisorCampoAdicionalRegistro oFactura) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daEmisorCampoAdicionalRegistro.cs:línea 30
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero)
+---------------------------------------
+-------------Save ---------------
+5/06/2024 15:53:48
+EsavBr.brFactura-ValidateCommand
+ExecuteNonQuery requiere una Connection abierta y disponible. El estado actual de la conexión es cerrada.
+   en System.Data.SqlClient.SqlCommand.ValidateCommand(String method, Boolean async)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daEmisorCampoAdicionalRegistro.Guardar(beEmisorCampoAdicionalRegistro oFactura)
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero)
+---------------------------------------
+-------------Save ---------------
+5/06/2024 15:54:27
+EsavBr.brFactura-ProxyException
+Se ha deshabilitado el acceso de red para el administrador de transacciones distribuidas (MSDTC). Habilite DTC para el acceso de red en la configuración de seguridad de MSDTC utilizando la herramienta administrativa Servicios de componentes.
+   en System.Transactions.Oletx.OletxTransactionManager.ProxyException(COMException comException)
+   en System.Transactions.TransactionInterop.GetOletxTransactionFromTransmitterPropigationToken(Byte[] propagationToken)
+   en System.Transactions.TransactionStatePSPEOperation.PSPEPromote(InternalTransaction tx)
+   en System.Transactions.TransactionStateDelegatedBase.EnterState(InternalTransaction tx)
+   en System.Transactions.EnlistableStates.Promote(InternalTransaction tx)
+   en System.Transactions.Transaction.Promote()
+   en System.Transactions.TransactionInterop.ConvertToOletxTransaction(Transaction transaction)
+   en System.Transactions.TransactionInterop.GetExportCookie(Transaction transaction, Byte[] whereabouts)
+   en System.Data.SqlClient.SqlInternalConnection.GetTransactionCookie(Transaction transaction, Byte[] whereAbouts)
+   en System.Data.SqlClient.SqlInternalConnection.EnlistNonNull(Transaction tx)
+   en System.Data.SqlClient.SqlInternalConnection.Enlist(Transaction tx)
+   en System.Data.ProviderBase.DbConnectionInternal.ActivateConnection(Transaction transaction)
+   en System.Data.ProviderBase.DbConnectionPool.PrepareConnection(DbConnection owningObject, DbConnectionInternal obj, Transaction transaction)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.Open()
+   en EsavDa.daEmisorCampoAdicionalRegistro.Guardar(beEmisorCampoAdicionalRegistro oFactura)
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero)
+---------------------------------------
+-------------Save ---------------
+5/06/2024 16:13:14
+EsavBr.brFactura-ProxyException
+Se ha deshabilitado el acceso de red para el administrador de transacciones distribuidas (MSDTC). Habilite DTC para el acceso de red en la configuración de seguridad de MSDTC utilizando la herramienta administrativa Servicios de componentes.
+   en System.Transactions.Oletx.OletxTransactionManager.ProxyException(COMException comException)
+   en System.Transactions.TransactionInterop.GetOletxTransactionFromTransmitterPropigationToken(Byte[] propagationToken)
+   en System.Transactions.TransactionStatePSPEOperation.PSPEPromote(InternalTransaction tx)
+   en System.Transactions.TransactionStateDelegatedBase.EnterState(InternalTransaction tx)
+   en System.Transactions.EnlistableStates.Promote(InternalTransaction tx)
+   en System.Transactions.Transaction.Promote()
+   en System.Transactions.TransactionInterop.ConvertToOletxTransaction(Transaction transaction)
+   en System.Transactions.TransactionInterop.GetExportCookie(Transaction transaction, Byte[] whereabouts)
+   en System.Data.SqlClient.SqlInternalConnection.GetTransactionCookie(Transaction transaction, Byte[] whereAbouts)
+   en System.Data.SqlClient.SqlInternalConnection.EnlistNonNull(Transaction tx)
+   en System.Data.SqlClient.SqlInternalConnection.Enlist(Transaction tx)
+   en System.Data.ProviderBase.DbConnectionInternal.ActivateConnection(Transaction transaction)
+   en System.Data.ProviderBase.DbConnectionPool.PrepareConnection(DbConnection owningObject, DbConnectionInternal obj, Transaction transaction)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   en System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   en System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   en System.Data.SqlClient.SqlConnection.Open()
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero)
+---------------------------------------
+-------------Save ---------------
+6/11/2024 1:14:58 p. m.
+EsavBr.brFactura-TdsExecuteRPC
+Desbordamiento de SqlDateTime. Debe estar entre 1/1/1753 12:00:00 AM y 12/31/9999 11:59:59 PM.
+   en System.Data.SqlClient.TdsParser.TdsExecuteRPC(SqlCommand cmd, _SqlRPC[] rpcArray, Int32 timeout, Boolean inSchema, SqlNotificationRequest notificationRequest, TdsParserStateObject stateObj, Boolean isCommandProc, Boolean sync, TaskCompletionSource`1 completion, Int32 startRpc, Int32 startParam)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daFactura.Save(SqlConnection cnn, beFactura eFactura, Int32& outNumero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daFactura.cs:línea 133
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brFactura.cs:línea 29
+---------------------------------------
+-------------Save ---------------
+6/11/2024 1:15:46 p. m.
+EsavBr.brFactura-TdsExecuteRPC
+Desbordamiento de SqlDateTime. Debe estar entre 1/1/1753 12:00:00 AM y 12/31/9999 11:59:59 PM.
+   en System.Data.SqlClient.TdsParser.TdsExecuteRPC(SqlCommand cmd, _SqlRPC[] rpcArray, Int32 timeout, Boolean inSchema, SqlNotificationRequest notificationRequest, TdsParserStateObject stateObj, Boolean isCommandProc, Boolean sync, TaskCompletionSource`1 completion, Int32 startRpc, Int32 startParam)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daFactura.Save(SqlConnection cnn, beFactura eFactura, Int32& outNumero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daFactura.cs:línea 133
+   en EsavBr.brFactura.Save(beFactura eComprobante, List`1 lDescuentoRecargo, List`1 lFormaPago, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lbDetalleSC, List`1 lDetalleSDR, List`1 lCampoAdicional, Int32& numero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brFactura.cs:línea 29
+---------------------------------------
+-------------AlmacenarCantidadDocumentos ---------------
+6/11/2024 13:19:27
+-GetResultCore
+Se han producido uno o varios errores.
+   en System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   en EsavBr.brGenerico.ListarTabla(String tabla, String columna, String key) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brGenerico.cs:línea 380
+   en EsavBr.brDocumentosEmitidos.<AlmacenarCantidadDocumentos>d__1.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brDocumentosEmitidos.cs:línea 57
+---------------------------------------
+-------------GuardarEC ---------------
+18/09/2025 10:33:32
+-ParseExact
+Referencia a cadena no establecida como una instancia de cadena.
+Nombre del parámetro: s
+   en System.DateTime.ParseExact(String s, String format, IFormatProvider provider)
+   en EsavBr.brComprobanteEstadoCuenta.Guardar(beEstadoCuentaObj Comprobante, String& Numero) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brComprobanteEstadoCuenta.cs:línea 26
+---------------------------------------
+-------------CrearRegistroEC ---------------
+18/09/2025 10:35:31
+-FirstOrDefault
+El valor no puede ser nulo.
+Nombre del parámetro: source
+   en System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable`1 source)
+   en EsavBr.brComprobanteEstadoCuenta.CrearRegistroEC(beEstadoCuentaObj Comprobante)
+---------------------------------------
+-------------GuardarBus ---------------
+6/10/2025 12:58:18 p. m.
+EsavBr.brBus-ReThrowWithPath
+'0x0A' is invalid within a JSON string. The string should be correctly escaped. Path: $ | LineNumber: 72 | BytePositionInLine: 68.
+   en System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& readStack, JsonReaderException ex)
+   en System.Text.Json.JsonSerializer.ReadCore(JsonSerializerOptions options, Utf8JsonReader& reader, ReadStack& readStack)
+   en System.Text.Json.JsonSerializer.ReadCore(Type returnType, JsonSerializerOptions options, Utf8JsonReader& reader)
+   en System.Text.Json.JsonSerializer.Deserialize(String json, Type returnType, JsonSerializerOptions options)
+   en System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   en EsavBr.brBus.GuardarBus(String tipoDocumentoId, String objCola, String idemisor, Int32 numero)
+---------------------------------------
+-------------GuardarProveedores ---------------
+7/10/2025 15:46:07
+-Merge
+Merge requires an ETag (which may be the '*' wildcard).
+   en Microsoft.WindowsAzure.Storage.Table.TableOperation.Merge(ITableEntity entity) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\Common\Table\TableOperation.Common.cs:línea 270
+   en EsavBr.brProveedores.GuardarProveedores(List`1 proveedores, Int32 accion) en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brProveedores.cs:línea 50
+---------------------------------------
+-------------GuardarProveedores ---------------
+7/10/2025 15:47:37
+-Merge
+Merge requires an ETag (which may be the '*' wildcard).
+   en Microsoft.WindowsAzure.Storage.Table.TableOperation.Merge(ITableEntity entity) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\Common\Table\TableOperation.Common.cs:línea 270
+   en EsavBr.brProveedores.GuardarProveedores(List`1 proveedores, Int32 accion)
+---------------------------------------
+-------------GuardarProveedores ---------------
+9/10/2025 12:01:46
+-<GuardarProveedores>g__AsignarString|0_0
+Referencia a objeto no establecida como instancia de un objeto.
+   en EsavBr.brProveedores.<GuardarProveedores>g__AsignarString|0_0(String key, String value, <>c__DisplayClass0_0& )
+   en EsavBr.brProveedores.<GuardarProveedores>d__0.MoveNext()
+---------------------------------------
+-------------GuardarProveedores ---------------
+9/10/2025 12:03:14
+-GenerateCMDForOperation
+El valor no puede ser nulo.
+Nombre del parámetro: Merge requires a valid PartitionKey
+   en Microsoft.WindowsAzure.Storage.Table.TableOperation.GenerateCMDForOperation(CloudTableClient client, CloudTable table, TableRequestOptions modifiedOptions) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Table\TableOperation.cs:línea 71
+   en Microsoft.WindowsAzure.Storage.Table.TableOperation.BeginExecute(CloudTableClient client, CloudTable table, TableRequestOptions requestOptions, OperationContext operationContext, AsyncCallback callback, Object state) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Table\TableOperation.cs:línea 56
+   en Microsoft.WindowsAzure.Storage.Table.CloudTable.BeginExecute(TableOperation operation, TableRequestOptions requestOptions, OperationContext operationContext, AsyncCallback callback, Object state) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Table\CloudTable.cs:línea 84
+   en Microsoft.WindowsAzure.Storage.Table.CloudTable.BeginExecute(TableOperation operation, AsyncCallback callback, Object state) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Table\CloudTable.cs:línea 69
+   en Microsoft.WindowsAzure.Storage.Core.Util.AsyncExtensions.TaskFromApm[T1,TResult](Func`4 beginMethod, Func`2 endMethod, T1 arg1, CancellationToken cancellationToken) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Util\AsyncExtensions.cs:línea 366
+   en Microsoft.WindowsAzure.Storage.Table.CloudTable.ExecuteAsync(TableOperation operation, CancellationToken cancellationToken) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Table\CloudTable.cs:línea 120
+   en Microsoft.WindowsAzure.Storage.Table.CloudTable.ExecuteAsync(TableOperation operation) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Table\CloudTable.cs:línea 108
+   en EsavBr.brProveedores.<GuardarProveedores>d__0.MoveNext()
+---------------------------------------
+-------------GuardarProveedores ---------------
+9/10/2025 12:09:31
+-EndExecuteAsync
+Error en el servidor remoto: (404) No se encontró.
+   en Microsoft.WindowsAzure.Storage.Core.Executor.Executor.EndExecuteAsync[T](IAsyncResult result) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Executor\Executor.cs:línea 51
+   en Microsoft.WindowsAzure.Storage.Core.Util.AsyncExtensions.<>c__DisplayClass2`1.<CreateCallback>b__0(IAsyncResult ar) en c:\Program Files (x86)\Jenkins\workspace\release_dotnet_master\Lib\ClassLibraryCommon\Core\Util\AsyncExtensions.cs:línea 69
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brProveedores.<GuardarProveedores>d__0.MoveNext()
+---------------------------------------
+-------------Save - brRCompras ---------------
+11/11/2025 14:36:14
+EsavBr.brRCompras-OnError
+Cannot insert the value NULL into column 'created_by', table 'dbEsavDocDom.dbo.Reporte_Esavcompras'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   en System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   en System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   en System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   en System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavDa.daRCompras.<Guardar>d__1.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daRCompras.cs:línea 71
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brRCompras.<Save>d__0.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brRCompras.cs:línea 23
+---------------------------------------
+-------------Save - brRCompras ---------------
+11/11/2025 14:43:40
+EsavBr.brRCompras-OnError
+Cannot insert the value NULL into column 'cat01_id', table 'dbEsavDocDom.dbo.Reporte_EsavcomprasDetalle'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   en System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   en System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   en System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   en System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavDa.daRComprasDetalle.<Save>d__0.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   en EsavBr.brRCompras.<Save>d__0.MoveNext() en C:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brRCompras.cs:línea 31
+---------------------------------------
+-------------CrearDataCxC ---------------
+16/12/2025 11:09:16 a. m.
+-StringToNumber
+La cadena de entrada no tiene el formato correcto.
+   en System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   en System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   en EsavBr.brCuentaxCobrar.CrearDataCxC(String objCola, String idemisor) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brCuentaxCobrar.cs:línea 24
+---------------------------------------
+-------------CrearDataCxC ---------------
+16/12/2025 11:15:39 a. m.
+-StringToNumber
+La cadena de entrada no tiene el formato correcto.
+   en System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   en System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   en EsavBr.brCuentaxCobrar.CrearDataCxC(String objCola, String idemisor)
+---------------------------------------
+-------------SerieGuardar ---------------
+2/01/2026 17:14:37
+EsavBr.brSerie-Guardar
+Error al guardar serie para la sede: 003
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 41
+---------------------------------------
+-------------SerieGuardar ---------------
+2/01/2026 17:16:33
+EsavBr.brSerie-Guardar
+Error al guardar serie para la sede: 003
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 41
+---------------------------------------
+-------------SerieGuardar ---------------
+2/01/2026 17:31:54
+EsavBr.brSerie-Guardar
+Error al guardar serie para la sede: 001
+   en EsavBr.brSerie.Guardar(beSerie oSerie) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brSerie.cs:línea 41
+---------------------------------------
+-------------Usuario_Guardar ---------------
+3/01/2026 10:54:47
+EsavBr.brUsuario-GetMetaTypeFromValue
+No hay ninguna asignación de tipo de objeto System.String[] a un tipo nativo de un proveedor administrado conocido.
+   en System.Data.SqlClient.MetaType.GetMetaTypeFromValue(Type dataType, Object value, Boolean inferLen, Boolean streamAllowed)
+   en System.Data.SqlClient.SqlParameter.GetMetaTypeOnly()
+   en System.Data.SqlClient.SqlParameter.Validate(Int32 index, Boolean isCommandProc)
+   en System.Data.SqlClient.SqlCommand.SetUpRPCParameters(_SqlRPC rpc, Int32 startCount, Boolean inSchema, SqlParameterCollection parameters)
+   en System.Data.SqlClient.SqlCommand.BuildRPC(Boolean inSchema, SqlParameterCollection parameters, _SqlRPC& rpc)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daSerie.GuardarSerieUsuario(SqlConnection cnn, beSerie oSerie) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daSerie.cs:línea 80
+   en EsavBr.brUsuario.Guardar(beUsuario oUsuario) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brUsuario.cs:línea 83
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 09:57:56
+EsavBr.brNotaCredito-OnError
+Error converting data type numeric to decimal.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.GuardarDescuentoRecargo(SqlConnection cnn, beNotaCreditoDescuentoRecargo eDescuentoRecargo) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 176
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 36
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 09:59:46
+EsavBr.brNotaCredito-OnError
+Cannot insert the value NULL into column 'fechaEmision', table 'dbEsavDocDom.dbo.NotaCredito'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.Guardar(SqlConnection cnn, beNotaCredito eNotaCredito, Int32& outNumero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 129
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 25
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:01:12
+EsavBr.brNotaCredito-OnError
+Cannot insert the value NULL into column 'fechaEmision', table 'dbEsavDocDom.dbo.NotaCredito'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.Guardar(SqlConnection cnn, beNotaCredito eNotaCredito, Int32& outNumero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 129
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 25
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:01:40
+EsavBr.brNotaCredito-OnError
+Error converting data type numeric to decimal.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.GuardarDescuentoRecargo(SqlConnection cnn, beNotaCreditoDescuentoRecargo eDescuentoRecargo) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 176
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 36
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:01:52
+EsavBr.brNotaCredito-OnError
+Cannot insert the value NULL into column 'fechaEmision', table 'dbEsavDocDom.dbo.NotaCredito'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.Guardar(SqlConnection cnn, beNotaCredito eNotaCredito, Int32& outNumero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 129
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 25
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:02:44
+EsavBr.brNotaCredito-OnError
+Error converting data type numeric to decimal.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.GuardarDescuentoRecargo(SqlConnection cnn, beNotaCreditoDescuentoRecargo eDescuentoRecargo) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 176
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 36
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:02:54
+EsavBr.brNotaCredito-OnError
+Cannot insert the value NULL into column 'fechaEmision', table 'dbEsavDocDom.dbo.NotaCredito'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.Guardar(SqlConnection cnn, beNotaCredito eNotaCredito, Int32& outNumero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 129
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 25
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:04:17
+EsavBr.brNotaCredito-OnError
+Error converting data type numeric to decimal.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.GuardarDescuentoRecargo(SqlConnection cnn, beNotaCreditoDescuentoRecargo eDescuentoRecargo) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 176
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 36
+---------------------------------------
+-------------Guardar_NotaCredito ---------------
+19/06/2026 10:08:19
+EsavBr.brNotaCredito-OnError
+Cannot insert the value NULL into column 'fechaEmision', table 'dbEsavDocDom.dbo.NotaCredito'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+   en System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   en System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   en System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   en System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   en System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   en System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   en EsavDa.daNotaCredito.Guardar(SqlConnection cnn, beNotaCredito eNotaCredito, Int32& outNumero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavDa\daNotaCredito.cs:línea 129
+   en EsavBr.brNotaCredito.Guardar(beNotaCredito eNotaCredito, List`1 lDescuentoRecargo, List`1 lImpuestoAdicional, List`1 lPaginacion, List`1 lDetalle, List`1 lDetalleCI, List`1 lDetalleIA, List`1 lDetalleSDR, List`1 lDetalleSC, List`1 lCampoAdicional, Int32& numero) en F:\DESARROLLO_JDM\FacturacionDominicana\EsavDocService\EsavBr\brNotaCredito.cs:línea 25
+---------------------------------------
